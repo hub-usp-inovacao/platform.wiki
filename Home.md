@@ -1,1 +1,1 @@
-[Atualizações]
+[Atualizações](Atualizações)
