@@ -6,7 +6,7 @@
     * >  Situação cadastral
 * Corrigido **erro na planilha** de cidade entre colchetes (i.e. ["São Paulo"])
 * **Cidade Sede** agora é apenas um **input de texto único**, não mais uma **lista** com adicionar mais
-* Aumentada a **similaridade** da **planilha de atualização** com a **planilha de empresas DNA USP** do Drive
+* Aumentada a **similaridade** de colunas entre **planilha de atualização** e a **planilha de empresas DNA USP** do Drive
 
 
 
