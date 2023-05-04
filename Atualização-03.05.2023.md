@@ -11,8 +11,8 @@
 
 ## Atualizações em estado de revisão técnica pela equipe
 
-Implementação do campo **natureza da empresa** no formulário de atualização
-Implementação do campo **cargo do sócio** no formulário de atualização
-Exibição dos dados do P&D&I
+* Implementação do campo **natureza da empresa** no formulário de atualização
+* Implementação do campo **cargo do sócio** no formulário de atualização
+* Exibição dos dados do P&D&I
 
 
