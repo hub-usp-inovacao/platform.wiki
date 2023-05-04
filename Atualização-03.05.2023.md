@@ -16,4 +16,6 @@
 * Implementação do campo **cargo do sócio** no formulário de atualização
 * Exibição dos dados do P&D&I
 
+Adicional: Vamos testar uma possível solução ao problema de sócios.
+
 
