@@ -1,2 +1,2 @@
-[Atualizações](Atualizações)
-[Reuniões](Reuniões)
+* [Atualizações](Atualizações)
+* [Reuniões](Reuniões)
