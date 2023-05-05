@@ -1,4 +1,4 @@
-## Atualizações que já estão na STI e IF
+## Atualizações que já estão em produção (STI) e homologação (IF)
 
 * Implementação de **novos campos** no formulário de atualizações
 
