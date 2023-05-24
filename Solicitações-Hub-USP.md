@@ -1,1 +1,0 @@
-Página destinada às solicitações simples do Hub 
