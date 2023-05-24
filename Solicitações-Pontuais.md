@@ -1,1 +1,2 @@
-a
+Lista de soluções pontuais:
+
