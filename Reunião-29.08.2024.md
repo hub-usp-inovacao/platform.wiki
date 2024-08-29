@@ -2,7 +2,7 @@
 
 **Presentes:** Bianca, Guilherme, Neylor, Luiz.
 
-1.** Apresentação do time:** Foram apresentados aos novos integrantes do time, Bianca e Guilherme.
+1. ** Apresentação do time:** Foram apresentados aos novos integrantes do time, Bianca e Guilherme.
 
 2. **Migração do backend:** O PDI e as fotos das empresas pararam de funcionar devido à atualização do Ruby. Portanto, continuaremos a migração para o Kotlin.
 
