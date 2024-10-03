@@ -4,7 +4,7 @@
 ## Demandas:
 - Analytics será reconfigurado para medir os acessos ao site.
 - A única parte que não está funcionando no HUB é o PDI.
-- A página Educação será atualizada com base nas listas de disciplinas do Júpiter e do Janus, e a prioridade é alta para tudo que aparece na página.
+- A página Educação será atualizada com base nas listas de disciplinas do Júpiter e do Janus, mas a prioridade atual são as informações que aparecem na página.
 - O link do Portal do Inventor mudou para https://usp.inteum.com/usp/InventorPortal/.
 - É necessário atualizar os dados no sistema.
 
