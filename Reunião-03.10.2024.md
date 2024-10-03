@@ -1,7 +1,7 @@
 # Reunião de Desenvolvimento
 **Presentes:** Bianca, Guilherme, Luiz, Neylor, Goldman
 
-## Demandas
+## Demandas:
 - Analytics será reconfigurado para medir os acessos ao site.
 - A única parte que não está funcionando no HUB é o PDI.
 - A página Educação será atualizada com base nas listas de disciplinas do Júpiter e do Janus, e a prioridade é alta para tudo que aparece na página.
