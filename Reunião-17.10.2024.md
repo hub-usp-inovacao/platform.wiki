@@ -12,4 +12,4 @@
 - A questão relacionada ao PDI foi concluída.
 - **Educação:** A parte de back-end está pronta, faltando apenas a atualização do front-end.
 - **ConexãoUSP:** O projeto foi abortado.
-- **Migração: **A migração está quase finalizada.
+- **Migração:** A migração está quase finalizada.
