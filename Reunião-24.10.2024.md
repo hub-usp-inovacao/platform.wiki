@@ -1,5 +1,5 @@
 # Reunião de Desenvolvimento
-**Presentes:**Bianca, Guilherme, Neylor e Luiz
+**Presentes:** Bianca, Guilherme, Neylor e Luiz
 
 ## Demandas: 
 * Iniciar o desenvolvimento do formulário de cadastro de empresas, integrando-o diretamente com o site.
