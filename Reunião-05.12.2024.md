@@ -10,6 +10,7 @@
 * Alterar o texto "Empresas" para "Empresas DNA USP".
 * Ajustar o posicionamento do logo das empresas (colocar mais acima).
 * Adicionar link para o regulamento de cadastramento de empresas.
+* Usar NUSP como identificador único do competências
 
 ## Atualizações:
 * Em disciplinas estamos pegando os dados do JupiterWeb.
