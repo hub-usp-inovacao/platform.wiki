@@ -14,7 +14,7 @@
 
 ## Atualizações:
 * Em disciplinas estamos pegando os dados do JupiterWeb.
-* Mudar o filtro para um checkbox.
+* Mudar o filtro da página de disciplinas sendo oferecidas para um checkbox.
 * Integrar dados do Janus.
 
 
