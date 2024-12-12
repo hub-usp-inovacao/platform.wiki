@@ -1,5 +1,5 @@
 # Reunião de Desenvolvimento
-**Presentes: ** Bianca, Neylor, Luiz, Goldman
+**Presentes:** Bianca, Neylor, Luiz, Goldman
 
 ## Demandas:
 * O sistema não está puxando todas as empresas. Há um déficit de 312 empresas que precisam ser verificadas.
