@@ -1,13 +1,24 @@
-- Organizar melhor o progresso em issues;
+# Reunião de desenvolvimento
 
-- Corrigir problema da página de contatos;
+**Presentes:** Neylor, Gold, Guilherme, Enzo, Gabriel, João
 
-- Atualização automática do banco de dados;
+## Pendencias:
 
-- Melhorar a questão dos filtros de disciplinas;
+> Organizar melhor o progresso em issues;
 
-- "Organizar" as planilhas;
+> Corrigir problema da página de contatos;
 
-- Continuar o desenvolvimento do cadastro;
+> Atualização automática do banco de dados;
 
-- Filtrar a planilha de competências pra exibir apenas docentes.
+> Melhorar a questão dos filtros de disciplinas;
+
+> "Organizar" as planilhas;
+
+> Continuar o desenvolvimento do cadastro;
+
+> Filtrar a planilha de competências pra exibir apenas docentes.
+ 
+* Próxima reunião:
+ > Data: 30/07
+
+ > Objetivo: Apresentar uma melhor organização do processo de desenvolvimento do HUB, abrindo issues, determinando encarregados e estipulando prazos.
