@@ -12,3 +12,4 @@
 * [Reunião 13.02.2025](Reunião-13.02.2025)
 * [Reunião 23.07.2025](Reunião-23.07.2025)
 * Reunião 30.07.2025 (Neylor faltou)
+* [Reunião 10.09.2025](Reunião-10.09.2025)
