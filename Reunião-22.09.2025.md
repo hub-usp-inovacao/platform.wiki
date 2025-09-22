@@ -1,3 +1,11 @@
+## Presentes
+- Fernanda
+- Neylor
+- Gold
+- João
+- Guilherme
+- Enzo
+
 ## Demandas
 
 - Guilherme: revisar o PR das disciplina
