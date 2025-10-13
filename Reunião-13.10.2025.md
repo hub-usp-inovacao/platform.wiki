@@ -6,14 +6,14 @@
 - Neylor
 - João 
 
-# Demandas: Examinar o formulário de cadastro e colocar no site
+# Demandas
 
 ## Enzo
-- formulário de cadastro
+- examinar e subir o formulário de cadastro
 
 ## Guilherme
 - Alinhar com o João o Feedback do relatório de erros e configurar os emails na produção
-- formulário de cadastro
+- examinar e subir formulário de cadastro
 
 ## João
 - Validar as planilhas usando o relatório de erros providenciado.
