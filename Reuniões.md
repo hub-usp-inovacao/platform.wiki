@@ -16,3 +16,4 @@
 * Reunião 15.09.2025 (por e-mail)
 * [Reunião 22.09.2025](Reunião-22.09.2025)
 * [Reunião 06.10.2025](Reunião-06.10.2025)
+* [Reunião 13.10.2025](Reunião-13.10.2025)
